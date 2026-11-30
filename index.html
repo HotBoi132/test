@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <style>
+        body {
+            background-color: #E8F4FC;
+        }
+
+        .profile {
+            margin-top: 20px;
+            margin-bottom: 20px;
+            padding: 50px 0;
+        }
+
+        .image {
+            height: 100%;
+        }
+
+        .image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .my-info button.freelance {
+            background-color: #ddeeff;
+            color: #136CFC;
+            border-style: none;
+            padding: 2px 20px 5px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+        }
+
+        .my-info h3.name {
+            margin-top: 20px;
+            font-size: 30px;
+            font-weight: 600;
+            color: rgb(50, 53, 56);
+        }
+
+        .my-info h3.name span {
+            color: #136CFC;
+        }
+
+        .my-info h1 {
+            font-size: 70px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+        }
+
+        .my-info p {
+            font-size: 20px;
+            color: rgb(32, 35, 37);
+        }
+
+        .my-info button.left {
+            font-size: 18px;
+            background-color: #136CFC;
+            color: white;
+            border-style: none;
+            padding: 8px 20px 10px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-right: 10px;
+        }
+
+        .my-info button.right {
+            font-size: 18px;
+            background-color: #ddeeff;
+            color: #136CFC;
+            border-style: none;
+            padding: 8px 20px 10px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+        }
+
+        .my-info .stats {
+            margin-top: 20px;
+            justify-content: space-between;
+        }
+
+        .my-info .stats h2 {
+            font-size: 30px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+        }
+
+        .about-me {
+            padding: 50px 0;
+            min-height: 100vh;
+        }
+
+        .about-me img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .about-me h2 {
+            font-size: 50px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+            text-align: center;
+            color: white;
+        }
+
+        .about-me .box {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.183);
+            padding: 20px;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .about-me .box h4 {
+            font-weight: 800;
+        }
+
+        .about-me .box .icon-box {
+            background-color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 10px;
+            color: #136CFC;
+            font-size: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 15px;
+        }
+
+        .about-me .box .text-box p {
+            font-weight: 400;
+            padding: 1px 0;
+        }
+
+        .about-me .box .text-box h4 {
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .offer {
+            padding: 50px 0;
+        }
+
+        .offer h3 {
+            font-size: 50px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+            text-align: center;
+
+        }
+
+        .offer .box {
+            box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+            width: 100%;
+            height: 300px;
+            border-radius: 20px;
+            padding: 35px 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+        }
+
+        .offer .box .box-icon {
+            width: 80px;
+            height: 80px;
+            background-color: #597ed61b;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 40px;
+            color: #136CFC;
+        }
+
+        .offer .box h4 {
+            font-size: 30px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+            margin-top: 20px;
+        }
+
+        .offer .box p {
+            font-size: 18px;
+            color: rgb(69, 75, 79);
+        }
+
+        .recent-work {
+            padding: 50px 0;
+        }
+
+        .recent-work h3 {
+            font-size: 50px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+            text-align: center;
+        }
+
+        .recent-work .group-project {
+            display: flex;
+            justify-content: center;
+            grid-gap: 25px;
+            margin: 30px;
+            flex-wrap: wrap;
+        }
+
+        .recent-work .group-project .my-project {
+            width: 240px;
+            height: 300px;
+            background-color: #136CFC;
+            border-radius: 20px;
+        }
+
+        .recent-work .group-project .my-project:hover {
+            transform: scale(1.03);
+            transition: 0.3s;
+        }
+
+        .recent-work .group-project .my-project img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .contact-me-map {
+            padding: 50px 0;
+        }
+
+        .contact-me-map .contact-me {
+            padding: 15px;
+        }
+
+        .contact-me-map .contact-me .content {
+            padding: 35px 45px;
+            border-radius: 20px;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+            background-color: #fdfdfd;
+            min-height: 650px;
+        }
+
+        .contact-me-map .map {
+            padding: 15px;
+        }
+
+        .contact-me-map h3 {
+            font-size: 50px;
+            font-weight: 800;
+            color: rgb(32, 35, 37);
+        }
+
+        .contact-me-map p {
+            font-size: 20px;
+            color: rgb(32, 35, 37);
+        }
+
+        .contact-me-map .map .content {
+            padding: 35px 45px;
+            border-radius: 20px;
+            box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+            min-height: 650px;
+            background-color: #fdfdfd;
+        }
+
+        .contact-me-map .map .content iframe {
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <!-- navbar -->
+    <nav id="home" class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">NGX CLASS</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="#home">Home</a>
+                    <a class="nav-link" href="#profile">Profile</a>
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#offer">Offer</a>
+                    <a class="nav-link" href="#projects">Projects</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- close navbar -->
+
+    <!-- profile -->
+    <div class="container">
+        <div id="profile" class="row profile">
+            <div class="my-info col-12 col-md-6 col-xl-7 p-1">
+                <div class="">
+                    <button class="freelance">Available for freelance work</button>
+                    <h3 class="name">I am <span>Davin</span></h3>
+                    <h1>Web Developer <br>
+                        + UX Designer</h1>
+                    <p>I build polished digital experiences that are modern, functional, and easy to use. From front-end
+                        design to responsive web interfaces, I help businesses look professional online.</p>
+                    <div style="display: flex;">
+                        <button class="left">See More</button>
+                        <button class="right">Let's talk</button>
+                    </div>
+                    <div class="stats" style="display: flex;">
+                        <div>
+                            <h2>5+</h2>
+                            <p>Years of Experience</p>
+                        </div>
+                        <div>
+                            <h2>30</h2>
+                            <p>Projects</p>
+                        </div>
+                        <div>
+                            <h2>100%</h2>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="image d-none d-xl-block col-12 col-md-6 col-xl-5 p-1">
+                <img src="image/Confident Asian Woman Doctor Portrait.png" alt="">
+            </div>
+        </div>
+    </div>
+    <!-- close profile -->
+
+    <!-- about me -->
+    <div id="about" style="background-color: #136CFC;" class="container-fluid">
+        <div class="container">
+            <div class="row about-me">
+                <div class="col-12">
+                    <h2>About Me</h2>
+                </div>
+                <div class="col-12 col-md-4 col-xl-5 p-1 p-5">
+                    <img src="image/images (1).jpg" alt="">
+                </div>
+                <div class="right col-12 col-md-8 col-xl-7 p-1">
+                    <div class="row">
+                        <div class="box about-text col-12">
+                            <h4>Who I am?</h4>
+                            <p>I am a creative developer focused on crafting clean, user-friendly interfaces that
+                                balance design and performance. I enjoy turning ideas into smooth digital experiences
+                                with strong visual clarity.</p>
+                            <p>My work blends modern design thinking, responsive layouts, and development best practices
+                                to deliver web experiences that feel confident, polished, and easy to navigate.</p>
+                            <h4>Personal Info</h4>
+                        </div>
+                        <div style=" display: flex; flex-wrap: no-wrap;" class="box col-12 col-xl-6">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text-box">
+                                <p>PHONE</p>
+                                <h4>+62 812 3456 7890</h4>
+                            </div>
+                        </div>
+                        <div style=" display: flex; flex-wrap: no-wrap;" class="box col-12 col-xl-6">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text-box">
+                                <p>PHONE</p>
+                                <h4>+62 812 3456 7890</h4>
+                            </div>
+                        </div>
+                        <div style=" display: flex; flex-wrap: no-wrap;" class="box col-12 col-xl-6">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text-box">
+                                <p>PHONE</p>
+                                <h4>+62 812 3456 7890</h4>
+                            </div>
+                        </div>
+                        <div style=" display: flex; flex-wrap: no-wrap;" class="box col-12 col-xl-6">
+                            <div class="icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="text-box">
+                                <p>PHONE</p>
+                                <h4>+62 812 3456 7890</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- close about me -->
+
+    <!-- what i offer -->
+    <div id="offer" class="container">
+        <div class="row offer">
+            <div class="title col-12 p-1">
+                <h3>What I Offer</h3>
+            </div>
+
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-xl-4 p-4">
+                <div class="box">
+                    <div class="box-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>Clean, responsive websites built with performance and usability in mind.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- close what i offer -->
+
+    <!-- recent work -->
+    <div id="projects" class="container">
+        <div class="row recent-work">
+            <div class="col-12 p-1">
+                <h3>Recent Work</h3>
+            </div>
+            <div class="group-project col-12 p-1">
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/00/6e/d6/006ed6dd24f22323c55e510844aa74ef.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/58/3a/8e/583a8e894758d0bd72d931cead32e585.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/9a/2c/38/9a2c38793501bda122523230a3321f2f.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/d4/b2/1b/d4b21bbf129306629552e1c353f57fc0.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/79/61/d0/7961d087021a06910ff9a584bf311705.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/81/af/b1/81afb1833f421747901ee6bdf5fba9fb.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/52/c2/1f/52c21ffb806a04d442c782bffacf3dda.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/1200x/fc/0a/ec/fc0aec8b0011c0ff5f86825abf0454d4.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/34/9a/0f/349a0fcc78c23c907f0b62af481a61f2.jpg" alt="">
+                </div>
+                <div class="my-project">
+                    <img src="https://i.pinimg.com/736x/9e/2d/bc/9e2dbc7a716bc02cf398ad1d3e8aa9ef.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- close recent work -->
+
+    <div class="container">
+        <div id="contact" class="row contact-me-map">
+            <!-- contact me -->
+            <div class="contact-me col-12 col-md-6">
+                <div class="content">
+                    <h3>Contact Me</h3>
+                    <p>Let build something thoughtful, polished, and effective together.</p>
+                    <form action="">
+                        <input type="text" placeholder="Your Name" class="form-control mb-3">
+                        <input type="email" placeholder="Your Email" class="form-control mb-3">
+                        <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"
+                            class="form-control mb-3"></textarea>
+                        <input type="submit" value="Send Message" class="btn btn-primary">
+                    </form>
+                </div>
+            </div>
+            <!-- close contact me -->
+
+            <!-- map -->
+            <div class="map col-12 col-md-6">
+                <div class="content">
+                    <h3>Map</h3>
+                    <p>Based in Cambodia and working with clients who value clean design and purposeful digital
+                        experiences.</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7818.433774554966!2d104.9131089444265!3d11.536293636141947!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2skh!4v1793712987169!5m2!1sen!2skh"
+                        style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+            </div>
+            <!-- close map -->
+        </div>
+    </div>
+
+    <!-- footer -->
+    <div class="container-fluid bg-dark">
+        <div class="container">
+            <div class="footer row">
+                <div class="col-12 col-md-7 col-xl-5 p-1">
+                    <h3>NGX Academy</h3>
+                    <p>Learn modern web development skills with our comprehensive courses.</p>
+                </div>
+                <div class="col-12 col-md-5 col-xl-2 p-1">
+                    <h4>Quick Links</h4>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-7 col-xl-3 p-1">
+                    <h4>My Information</h4>
+                    <p>Email: info@ngxacademy.com</p>
+                    <p>Phone: +1 (123) 456-7890</p>
+                </div>
+                <div class="col-12 col-md-5 col-xl-2 p-1">
+                    <h4>Follow Me</h4>
+                    <a href="#"><i class="fab fa-facebook fa-2x me-3"></i>Facebook</a>
+                    <a href="#"><i class="fab fa-twitter fa-2x me-3"></i>Twitter</a>
+                    <a href="#"><i class="fab fa-linkedin fa-2x me-3"></i>LinkedIn</a>
+                    <a href="#"><i class="fab fa-github fa-2x me-3"></i>GitHub</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- close footer -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
